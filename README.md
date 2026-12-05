@@ -1,30 +1,42 @@
 
-<!-- ====================================================== -->
-<!--             NITHEESH KUMAR S - PROFILE                 -->
-<!--           PREMIUM CYBERPUNK EDITION                    -->
-<!-- ====================================================== -->
+<!-- ======================================================
+   NITHEESH KUMAR S | NEON CODING EXPERIENCE
+   CYBER DEVELOPER EDITION
+======================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:090014,25:240046,55:5A189A,80:7B2CBF,100:00F5D4&text=NITHEESH%20KUMAR%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20GAME%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=14&descAlignY=57&animation=fadeIn&stroke=00F5D4&strokeWidth=1" />
+<!-- NEON ANIMATED HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=00F5D4&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+Digital+Universe+%F0%9F%8C%8C;Full+Stack+Developer+%F0%9F%92%BB;Creative+Game+Developer+%F0%9F%8E%AE;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Building+Ideas+Into+Reality+%E2%9C%A8" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,20:071A33,45:312E81,75:0369A1,100:020617&text=NITHEESH%20KUMAR%20S&fontSize=48&fontColor=00E5FF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST%20%7C%20CREATOR&descSize=14&descColor=FFFFFF&descAlignY=58&animation=fadeIn"/>
+
+<!-- ADVANCED TEXT ANIMATION -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=25&duration=1500&pause=600&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=HELLO%2C+WORLD!;I+AM+NITHEESH+KUMAR;FULL+STACK+DEVELOPER;JAVA+%7C+PYTHON+%7C+REACT;BUILDING+THE+FUTURE+WITH+CODE;THINK.+CODE.+INNOVATE." />
 
 <br>
 
-<a href="https://nitheesh9464-lang.github.io/portfolio">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-00F5D4?style=for-the-badge&logo=googlechrome&logoColor=black" />
+<!-- CODING ANIMATION 1 -->
+
+<img width="80%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+<br><br>
+
+<a href="https://nitheesh-ui-ux.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-00E5FF?style=for-the-badge&labelColor=020617&color=00E5FF"/>
 </a>
-<a href="https://www.linkedin.com/in/nitheeshkumar-dev/">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+
 <a href="https://github.com/nnitheesh863-maker">
-<img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black&labelColor=020617"/>
+</a>
+
+<a href="https://www.linkedin.com/in/nitheeshkumar-dev/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&labelColor=020617"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=nnitheesh863-maker&style=for-the-badge&color=7B2CBF&label=PROFILE+VISITORS" />
+<img src="https://komarev.com/ghpvc/?username=nnitheesh863-maker&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -34,77 +46,51 @@
 
 <div align="center">
 
-## ◈ THE DEVELOPER BEHIND THE CODE ◈
-
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:020617,50:312E81,100:0369A1&text=01%20%2F%2F%20ABOUT%20THE%20DEVELOPER&fontSize=20&fontColor=FFFFFF"/>
 
 </div>
 
-### 👨‍💻 About Me
+<img align="right" width="36%" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif"/>
 
-Hey! I'm **Nitheesh Kumar S**, a Computer Science with Data Analytics student passionate about creating innovative digital experiences.
+### 👨‍💻 WHO AM I?
 
-I enjoy developing full-stack applications, experimenting with AI technologies, designing interactive gameplay systems and transforming creative ideas into functional products.
+Hey! I'm **Nitheesh Kumar S**.
 
-- 🎓 B.Sc. Computer Science with Data Analytics.
-- 💻 Full Stack Application Development.
-- 🎮 Currently developing multiple interactive games.
-- 🤖 Exploring Artificial Intelligence & Machine Learning.
-- 🌐 Building applications using MERN technologies.
-- 🏆 Odoo Hackathon 2026 – Gujarat Finalist.
-- 🤝 Believe in creativity, persistence and continuous learning.
+🎓 Computer Science with Data Analytics student.
+
+💻 Full Stack Developer.
+
+🎮 Game Development Enthusiast.
+
+🤖 AI & Machine Learning Explorer.
+
+⚡ Passionate about building creative digital products.
+
+🏆 Odoo Hackathon 2026 – Gujarat Finalist.
+
+**My philosophy:**
+
+> Great software is built with curiosity, creativity and consistency.
 
 <br clear="right"/>
 
 ---
 
-<!-- DIGITAL IDENTITY -->
+<!-- CODING MATRIX SECTION -->
 
 <div align="center">
 
-## ◈ MY DIGITAL IDENTITY ◈
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,40:064E3B,100:0E7490&text=02%20%2F%2F%20ENTER%20THE%20CODE%20MATRIX&fontSize=22&fontColor=FFFFFF"/>
+
+<br>
+
+<img width="85%" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&duration=1800&pause=500&color=39FF14&center=true&vCenter=true&width=750&lines=INITIALIZING+DEVELOPER+MODE...;LOADING+CREATIVITY...;COMPILING+NEW+IDEAS...;DEBUGGING+THE+IMPOSSIBLE...;SYSTEM+STATUS%3A+BUILDING+THE+FUTURE"/>
 
 </div>
-
-```javascript
-const nitheesh = {
-    name: "Nitheesh Kumar S",
-
-    education: "B.Sc. Computer Science with Data Analytics",
-
-    roles: [
-        "Full Stack Developer",
-        "Game Developer",
-        "AI & ML Enthusiast"
-    ],
-
-    techStack: [
-        "Java",
-        "Python",
-        "JavaScript",
-        "React",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "MySQL"
-    ],
-
-    currentlyBuilding: [
-        "Full Stack Applications",
-        "Interactive Games",
-        "AI-Powered Solutions"
-    ],
-
-    interests: [
-        "Game Mechanics",
-        "Creative Problem Solving",
-        "Machine Learning",
-        "Real-Time Applications"
-    ],
-
-    mindset: "Imagine | Develop | Improve | Repeat"
-};
-```
 
 ---
 
@@ -112,29 +98,132 @@ const nitheesh = {
 
 <div align="center">
 
-## ◈ TECHNOLOGY ARSENAL ◈
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,50:312E81,100:0369A1&text=03%20%2F%2F%20MY%20TECH%20ARSENAL&fontSize=23&fontColor=FFFFFF"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=B517FF&center=true&vCenter=true&width=500&lines=Technologies+I+Use+To+Build+The+Future...;Turning+Code+Into+Experiences..." />
+<br>
 
-### ⚡ Programming Languages
+### ⚡ PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css&theme=dark"/>
 
-### 🎨 Frontend Engineering
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,html,css,js&theme=dark" />
+### 🎨 FRONTEND DEVELOPMENT
 
-### ⚙️ Backend & Database
+<img src="https://skillicons.dev/icons?i=react,tailwind,html,css,js&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+<br><br>
 
-### 🎮 Game Development & Creative Tools
+### ⚙️ BACKEND DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=unity,unreal,blender,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"/>
 
-### 🧠 AI, Data & Developer Tools
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,git,github,vscode,postman,docker&theme=dark" />
+### 🗄️ DATABASE TECHNOLOGIES
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark"/>
+
+<br><br>
+
+### 🧠 AI & MACHINE LEARNING
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark"/>
+
+<br><br>
+
+### 🛠️ DEVELOPER TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma&theme=dark"/>
+
+</div>
+
+---
+
+<!-- CODING SECTION 2 -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,50:064E3B,100:0369A1&text=04%20%2F%2F%20THE%20ART%20OF%20CODING&fontSize=22&fontColor=FFFFFF"/>
+
+<br>
+
+<img width="80%" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif"/>
+
+### WRITE CODE. SOLVE PROBLEMS. CREATE IMPACT.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2000&pause=700&color=00E5FF&center=true&vCenter=true&width=700&lines=JAVA+%3E+LOGIC;PYTHON+%3E+INTELLIGENCE;REACT+%3E+EXPERIENCES;NODE.JS+%3E+BACKEND;MONGODB+%3E+DATA"/>
+
+</div>
+
+---
+
+<!-- PROJECTS -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,50:312E81,100:0369A1&text=05%20%2F%2F%20PROJECT%20LABORATORY&fontSize=22&fontColor=FFFFFF"/>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🏭 COUTURE INTELLIGENCE
+
+<img src="https://img.shields.io/badge/AI%20%2B%20FULL%20STACK-7C3AED?style=for-the-badge"/>
+
+Smart garment production optimization using machine learning and real-time analytics.
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,python"/>
+
+</td>
+<td width="50%" align="center">
+
+### 🌾 CROP DISEASE DETECTION
+
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-16A34A?style=for-the-badge"/>
+
+Intelligent agricultural disease detection.
+
+<img src="https://skillicons.dev/icons?i=python,react,nodejs"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 🏫 COLLEGE MANAGEMENT
+
+<img src="https://img.shields.io/badge/FULL%20STACK-0284C7?style=for-the-badge"/>
+
+College management with real-time communication.
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb"/>
+
+</td>
+<td width="50%" align="center">
+
+### 🧠 COGNITIVE INSIGHTS ENGINE
+
+<img src="https://img.shields.io/badge/REAL%20TIME%20ANALYTICS-A855F7?style=for-the-badge"/>
+
+Real-time tracking and analytics using MERN.
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs"/>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🏆 ASSETFLOW
+
+<img src="https://img.shields.io/badge/ODOO%20HACKATHON%202026-GUJARAT%20FINALIST-FFD700?style=for-the-badge"/>
+
+**TEAM TECHTITANS**
 
 </div>
 
@@ -144,143 +233,78 @@ const nitheesh = {
 
 <div align="center">
 
-## ◈ GAME DEVELOPMENT LAB ◈
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,50:5A189A,100:00B4D8&height=100&text=IMAGINE.%20DESIGN.%20PLAY.&fontSize=28&fontColor=FFFFFF&animation=fadeIn" />
-
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="350" />
-
-### 🎮 Currently Developing Interactive Games
-
-Creating gameplay experiences with unique mechanics, puzzle-solving systems, challenging levels and creative environments.
-
-</div>
-
-| Game | Genre | Core Gameplay |
-|:---|:---:|:---|
-| 🔑 Key Chain | Puzzle | Collect keys in dependency order |
-| 🌱 Compost Master | Nature | Sort organic materials into stages |
-| 📜 Chronicle Commutator | Adventure | Solve parchment-seal electrical puzzles |
-| ❄️ Crevasse Bridge Stroboscope | Strategy | Navigate rotating mechanisms and icy terrain |
-
-### 🕹️ Game Development Interests
-
-- 🧩 Puzzle mechanics and logical challenges.
-- ⚡ Interactive systems and game physics.
-- 🌍 Environment and level design.
-- 🎯 Difficulty progression and gameplay balancing.
-- 🎨 Game animations and visual effects.
-- 🚀 Creating unique player experiences.
-
-<details>
-<summary><b>🔮 My Game Development Vision</b></summary>
-
-I am exploring different game genres and developing multiple original game concepts.
-
-My focus is to create games with engaging mechanics, meaningful challenges, creative level designs and smooth player interactions.
-
-</details>
-
----
-
-<!-- PROJECTS -->
-
-<div align="center">
-
-## ◈ PROJECT SHOWCASE ◈
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=500&lines=Building+Solutions+That+Matter;From+Ideas+To+Real+Applications" />
-
-</div>
-
-### 🏭 01. AI Smart Garment Production Optimization
-
-<img align="right" width="100" src="https://skillicons.dev/icons?i=react,nodejs,mongodb,python" />
-
-**Couture Intelligence**
-
-- AI-powered garment production optimization.
-- Production forecasting and delay prediction.
-- Worker performance analysis.
-- Resource optimization and waste analysis.
-- Admin, Manager and Employee dashboards.
-
-**Tech:** React | Node.js | Express | MongoDB | Python | ML
-
-<br clear="right"/>
-
-### 🌾 02. Crop Disease Detection
-
-- Intelligent crop disease detection application.
-- Machine learning integration.
-- Agricultural problem-solving through technology.
-
-**Tech:** React | Tailwind CSS | Node.js | MongoDB | ML
-
-### 🏫 03. College Management System
-
-- Full-stack college management platform.
-- Real-time communication.
-- Centralized activity management.
-
-**Tech:** React | Node.js | Express | MongoDB | Socket.IO
-
-### 🧠 04. Cognitive Insights Engine
-
-- MERN-based real-time tracking application.
-- Interactive analytical features.
-- Data-driven insights.
-
-**Tech:** MongoDB | Express | React | Node.js
-
-### 🏆 05. AssetFlow – Odoo Hackathon 2026
-
-- Team: TECHTITANS.
-- Gujarat finalist.
-- Asset management solution.
-
----
-
-<!-- EXPERIENCE -->
-
-<div align="center">
-
-## ◈ PROFESSIONAL EXPERIENCE ◈
-
-</div>
-
-### 💼 Software Development Intern
-
-**Prime Vector Technologies – Bangalore**
-
-- Practical software development exposure.
-- Programming and debugging experience.
-- Improved technical and analytical skills.
-- Understanding real-world development workflows.
-
----
-
-<!-- GITHUB ANALYTICS -->
-
-<div align="center">
-
-## ◈ GITHUB ANALYTICS ◈
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=00F5D4&center=true&vCenter=true&width=450&lines=My+Coding+Activity+%26+Statistics;Consistency+Creates+Progress..." />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,50:312E81,100:0369A1&text=06%20%2F%2F%20GAME%20DEVELOPMENT%20ZONE&fontSize=22&fontColor=FFFFFF"/>
 
 <br>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nnitheesh863-maker&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=B517FF&text_color=FFFFFF&count_private=true" />
+<img width="75%" src="https://media.giphy.com/media/11YMhfLfGoq5Gg/giphy.gif"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nnitheesh863-maker&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF" />
+### 🎮 CURRENTLY BUILDING GAMES
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 🔑 KEY CHAIN
+
+Dependency-based puzzle adventure.
+
+</td>
+<td align="center" width="50%">
+
+### 🌱 COMPOST MASTER
+
+Nature-based sorting challenge.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 📜 CHRONICLE COMMUTATOR
+
+Mechanism-based adventure puzzle.
+
+</td>
+<td align="center" width="50%">
+
+### ❄️ CREVASSE BRIDGE STROBOSCOPE
+
+Icefield strategy challenge.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=2000&pause=700&color=A78BFA&center=true&vCenter=true&width=700&lines=GAME+DESIGN;GAMEPLAY+MECHANICS;LEVEL+ENGINEERING;PUZZLE+SYSTEMS;MORE+GAMES+IN+DEVELOPMENT"/>
+
+</div>
+
+---
+
+<!-- DEVELOPER ANALYTICS -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,50:312E81,100:0369A1&text=07%20%2F%2F%20DEVELOPER%20ANALYTICS&fontSize=22&fontColor=FFFFFF"/>
+
+<br>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nnitheesh863-maker&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050812&title_color=00E5FF&icon_color=7C3AED&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nnitheesh863-maker&layout=compact&theme=tokyonight&hide_border=true&bg_color=050812&title_color=00E5FF&text_color=FFFFFF"/>
 
 <br><br>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=nnitheesh863-maker&theme=tokyonight&hide_border=true&background=0D1117&ring=B517FF&fire=00F5D4&currStreakLabel=00F5D4" />
+<img width="85%" src="https://streak-stats.demolab.com?user=nnitheesh863-maker&theme=tokyonight&hide_border=true&background=050812&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF"/>
 
 <br><br>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nnitheesh863-maker&bg_color=0D1117&color=00F5D4&line=7B2CBF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20UNIVERSE" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nnitheesh863-maker&bg_color=050812&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=CODING%20ACTIVITY"/>
 
 </div>
 
@@ -290,9 +314,11 @@ My focus is to create games with engaging mechanics, meaningful challenges, crea
 
 <div align="center">
 
-## ◈ CONTRIBUTION SNAKE ◈
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,50:064E3B,100:0369A1&text=08%20%2F%2F%20CONTRIBUTION%20MATRIX&fontSize=22&fontColor=FFFFFF"/>
 
-<img src="https://raw.githubusercontent.com/nnitheesh863-maker/nnitheesh863-maker/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
+<br>
+
+<img src="https://raw.githubusercontent.com/nnitheesh863-maker/nnitheesh863-maker/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
@@ -302,18 +328,17 @@ My focus is to create games with engaging mechanics, meaningful challenges, crea
 
 <div align="center">
 
-## ◈ CURRENTLY EXPLORING ◈
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:020617,50:312E81,100:0369A1&text=09%20%2F%2F%20NEXT%20MISSION&fontSize=22&fontColor=FFFFFF"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&duration=1700&pause=600&color=00E5FF&center=true&vCenter=true&width=750&height=160&lines=MASTERING+JAVA+AND+DSA;BUILDING+ADVANCED+FULL+STACK+APPS;EXPLORING+AI+AND+LLMs;DEVELOPING+ORIGINAL+GAMES;CREATING+BETTER+USER+EXPERIENCES"/>
+
+<br>
+
+<img width="70%" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXpzN2phbHRkbmN5MnY0NGlmanF5a2xzZ29rZXR0aWhlbzk1OWhraCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/AVSl859um5sCA/giphy.gif"/>
 
 </div>
-
-| Area | Focus |
-|:---|:---|
-| ☕ Java | Programming & DSA |
-| ⚛️ MERN | Full Stack Development |
-| 🎮 Games | Interactive Game Development |
-| 🤖 AI | Machine Learning & LLMs |
-| 🐍 Python | Backend & Data Analytics |
-| 💡 Innovation | Real-World Projects |
 
 ---
 
@@ -321,32 +346,28 @@ My focus is to create games with engaging mechanics, meaningful challenges, crea
 
 <div align="center">
 
-## ◈ CONNECT WITH ME ◈
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:020617,35:312E81,70:0369A1,100:00E5FF&section=footer&text=LET'S%20BUILD%20THE%20FUTURE&fontSize=27&fontColor=FFFFFF&fontAlignY=55"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=1000&color=B517FF&center=true&vCenter=true&width=450&lines=Let's+Build+Something+Amazing!;Open+To+Learning+%26+Collaboration!" />
-
-<br>
-
-<a href="https://github.com/nnitheesh863-maker">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://nitheesh-ui-ux.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
 
 <a href="https://www.linkedin.com/in/nitheeshkumar-dev/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://nitheesh9464-lang.github.io/portfolio">
-<img src="https://img.shields.io/badge/PORTFOLIO-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://github.com/nnitheesh863-maker">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,35:5A189A,70:240046,100:090014&height=180&section=footer&text=THANKS%20FOR%20VISITING&fontSize=27&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=22&duration=1800&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=EAT+%3E+SLEEP+%3E+CODE+%3E+REPEAT;DREAM+BIG.+BUILD+BIGGER.;KEEP+CREATING.+KEEP+EVOLVING."/>
 
-<h3>⚡ THINK. CREATE. INNOVATE. REPEAT. ⚡</h3>
+<br>
 
-<sub>Designed with creativity and built with passion by Nitheesh Kumar S.</sub>
+<sub>© 2026 Nitheesh Kumar S | Crafted with code and creativity.</sub>
 
 </div>
 
-<!-- ================= END ================= -->
+<!-- END OF PROFILE -->
